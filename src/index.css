@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Dancing+Script:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Montserrat", sans-serif;
+  --font-handwriting: "Dancing Script", cursive;
+  
+  --color-natural-bg: #FAF7F2;
+  --color-natural-glow-from: #FFF9F5;
+  --color-natural-glow-to: #F3E9DC;
+  --color-natural-text: #5A5A40;
+  --color-natural-muted: #8E8E7A;
+  --color-natural-light-muted: #A4A490;
+  --color-natural-accent: #C18C8C;
+  --color-natural-border: #E5DFD3;
+  --color-natural-card-border: #F0EBE3;
+  --color-natural-stem: #8FA382;
+
+  --color-tulip-red: #E15B64;
+  --color-tulip-pink: #FFB7C5;
+  --color-tulip-yellow: #E8C170;
+  --color-tulip-white: #F9F6F0;
+  --color-tulip-purple: #B298B2;
+  
+  --animate-sway: sway 6s ease-in-out infinite;
+  --animate-sway-slow: sway 10s ease-in-out infinite;
+  --animate-float-slow: float 8s ease-in-out infinite;
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(2deg); }
+}
+
+/* Custom styling utilities */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Envelope 3D styling */
+.envelope-wrapper {
+  position: relative;
+  perspective: 1000px;
+}
+
+.letter-paper {
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.5s;
+}
+
+/* Backdrops and polaroid style */
+.polaroid-shadow {
+  box-shadow: 0 4px 15px -3px rgba(120, 113, 108, 0.15), 0 4px 6px -4px rgba(120, 113, 108, 0.1);
+}
+
+/* Elegant custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #E5DFD3;
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #C18C8C;
+}
+
+.polaroid-card {
+  background: white;
+  padding: 12px 12px 24px 12px;
+  border-radius: 4px;
+  border: 1px solid rgba(229, 224, 216, 0.6);
+  box-shadow: 0 10px 25px -10px rgba(0,0,0,0.1), 0 3px 10px -5px rgba(0,0,0,0.05);
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s;
+}
+
+.polaroid-card:hover {
+  box-shadow: 0 15px 30px -10px rgba(0,0,0,0.15), 0 5px 15px -5px rgba(0,0,0,0.08);
+}

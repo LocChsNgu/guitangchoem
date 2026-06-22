@@ -1,0 +1,6 @@
+{
+  "name": "Tulip Whispers",
+  "description": "Một góc nhỏ gửi gắm lời tâm sự ngọt ngào bên những bông hoa tulip nở rộ, cùng album ảnh kỷ niệm lãng mạn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
